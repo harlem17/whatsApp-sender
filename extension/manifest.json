@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "WhatsApp Sender Plus (Colombia)",
+    "description": "Envía mensajes por WhatsApp Web con mensajes predeterminados personalizados (+57).",
+    "version": "2.1",
+    "permissions": ["storage", "tabs"],
+    "host_permissions": [
+      "https://web.whatsapp.com/*"
+    ],
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
+  

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>WhatsApp Sender Plus 🇨🇴</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 320px;
+      padding: 15px;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      text-align: center;
+      color: #075E54;
+      margin-bottom: 10px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 12px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1ebe5d;
+    }
+    small {
+      color: #555;
+      display: block;
+      margin-top: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>WhatsApp Sender Plus 🇨🇴</h2>
+
+  <label for="telefono">📱 Número:</label>
+  <div style="display:flex; align-items:center;">
+    <span style="font-weight:bold; margin-right:5px;">+57</span>
+    <input id="telefono" type="text" placeholder="Ej: 3112345678" style="flex:1;">
+  </div>
+
+  <label for="mensajes">💬 Mensaje predeterminado:</label>
+  <select id="mensajes"></select>
+
+  <h4 style="margin-top:15px; color:#075E54;">➕ Agregar nuevo mensaje</h4>
+
+  <label for="nombreMensaje">Nombre:</label>
+  <input id="nombreMensaje" type="text" placeholder="Ej: Saludo inicial">
+
+  <label for="contenidoMensaje">Contenido:</label>
+  <textarea id="contenidoMensaje" rows="2" placeholder="Escribe el mensaje aquí..."></textarea>
+
+  <button id="agregar">Guardar mensaje</button>
+
+  <button id="enviar">Abrir chat con mensaje</button>
+
+  <small>El mensaje se abrirá en la pestaña actual de WhatsApp Web.</small>
+
+  <script src="popup.js"></script>
+</body>
+</html>
